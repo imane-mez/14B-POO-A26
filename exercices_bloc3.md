@@ -23,7 +23,7 @@ Mettre en pratique l’utilisation d’une base de données en C#.
 
 
 #### Solution
-Téléchargez la solution : [S12E1-BD-Solution]()
+Téléchargez la solution : [S12E1-BD-Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/Exercices/cours%2023/S12E1-BD%20-%20Solution.zip)
 
 :::
 
@@ -52,10 +52,10 @@ Vous devez modifier l'application afin de permettre à un utilisatuer d'ajouter 
 
 4) Compléter les méthode du formulaire permettant l'affichage des détails d'un livre sélectionné dans la liste. Lors de l'affichage des détails d'un livre, vous devez obtenir le livre à partir de la base de données.
 
-<!--
+
 #### Solution
-Téléchargez la solution : [S12E2-CompositionObjets-Solution](https://gitlab.com/420-14b-fx/contenu/-/blob/main/bloc3/cours%2023/S12E2-CompositionObjets%20-%20Solution.zip)
--->
+Téléchargez la solution : [S12E2-CompositionObjets-Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/Exercices/cours%2024/S12E2-CompositionObjets%20-%20Solution.zip)
+
 <!-- ::: -->
 
 

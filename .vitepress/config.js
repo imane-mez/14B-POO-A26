@@ -84,10 +84,10 @@ export default defineConfig({
     //       { text: 'Recherche dichotomique', link: '/recherche_dichotomique' },
           { text: 'WPF', 
             items : [
-                { text: 'Gestion de fichiers ✨', link: '/file_dialog' },
+                { text: 'Gestion de fichiers', link: '/file_dialog' },
                 { text: 'ListeView ✨', link: '/listview' },
-                { text: 'TimeSpanUpDown Control', link: '/timespan_up_down_control' },
-                { text: 'Contrôles dynamiques', link: '/controles_dynamiques' },  
+                // { text: 'TimeSpanUpDown Control', link: '/timespan_up_down_control' },
+                { text: 'Contrôles dynamiques ✨', link: '/controles_dynamiques' },  
             
             ]
           },

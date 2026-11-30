@@ -6,11 +6,11 @@ outline: deep
 
 # La génération de contrôle dynamiques
 
-La génération de contrôle dynamique en WPF permet de créer des interfaces utilisateur flexibles et réactives. Cela permet de créer des ccontrôles (boutons, textes, listes, etc.) pendant l'exécution du programme plutôt qu'à la conception.
+La génération de contrôle dynamique en WPF permet de créer des interfaces utilisateur flexibles et réactives. Cela permet de créer des contrôles (boutons, textes, listes, etc.) pendant l'exécution du programme plutôt qu'à la conception.
 
-## Exemple : Création Dynamique d'un Bouton
+## Exemple : Création Dynamique d'une galerie d'images cliquables
 
-Imaginons que vous voulez créer un bouton dynamiquement lorsqu'un utilisateur effectue une certaine action (par exemple, clique sur un autre bouton).
+Imaginons que vous voulez créer **dynamiquement** une galerie d'images cliquables à partir d'une liste de personnes. Chaque image représente une personne et le clic sur une image affiche les informations d'une personne.
 
 **Définition de la classe Personne :**
 
@@ -43,13 +43,13 @@ public class Personne
 
 **Définition de l'Interface en XAML** :
 
-```c#
+```xml
 <Window x:Class="ControlesDynamiquesExmple.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="MainWindow" Height="350" Width="525">
     <Grid>
-       <ScrollViewer Height="300">
+       <ScrollViewer Height="300" VerticalScrollBarVisibility="Auto">
         <WrapPanel Name="wpImages">
             <!-- Les images seront ajoutées ici -->
         </WrapPanel>
@@ -69,7 +69,7 @@ public partial class MainWindow : Window
         AfficherImages();
     }
 
-    private void LoadImAfficherImagesages()
+    private void AfficherImages()
     {
         //Liste de personnes
         List<Personne> personnes = new List<Personne>
@@ -84,7 +84,7 @@ public partial class MainWindow : Window
              //Création du bitmap de la personne
             BitmapImage biPersonne = new BitmapImage();
             biPersonne.BeginInit();
-            biPersonne.UriSource = new Uri(plageHoraire.Film.Image);
+            biPersonne.UriSource = new Uri(personne.Image);
 
              //Conserve en mémoire l'image pour ne pas block le fichier en écriture.
             biPersonne.CacheOption = BitmapCacheOption.OnLoad; 
@@ -98,7 +98,7 @@ public partial class MainWindow : Window
             //Création de la balise Image
             Image img = new Image();
             img.Stretch = Stretch.Uniform;
-            img.Source = biFibiPersonnelm;
+            img.Source = biPersonne;
             img.Margin = new Thickness(2);
             img.HorizontalAlignment = HorizontalAlignment.Center;
             img.VerticalAlignment = VerticalAlignment.Center;
@@ -112,7 +112,7 @@ public partial class MainWindow : Window
             img.MouseLeftButtonUp += new MouseButtonEventHandler(Image_Click);
    
             //Ajout de l'image au WrapPanel
-            wpImages.Children.Add(image);
+            wpImages.Children.Add(img);
         }
     }
 
@@ -136,10 +136,10 @@ public partial class MainWindow : Window
 ```
 
 1) Pour chaque objet Personne, une image est créée à partir de la propriété Image
-2) L'objet Personne est stocké dans la propriété **Tag** de l'image. **Tous les contrôles WPF possède cette propriété.**
+2) L'objet Personne est stocké dans la propriété **Tag** de l'image. **Tous les contrôles WPF possèdent cette propriété.**
 3) Un gestionnaire d'événements **Image_Click** est attaché à chaque image. 
 4) Lorsqu'une image est cliquée, le gestionnaire d'événements extrait l'objet Personne du Tag et affiche son nom.
 
 ## Démonstration
 
-Téléchargez la démonstraton : [DemoControlesDynamique.zip](https://gitlab.com/420-14b-fx/contenu/-/blob/main/bloc3/cours%2026/DemoControlesDynamique.zip)
+Téléchargez la démonstraton : [DemoControlesDynamique.zip](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/D%C3%A9mo/Cours%2026/DemoControlesDynamique.zip)
