@@ -56,11 +56,11 @@ Vous devez modifier l'application afin de permettre à un utilisatuer d'ajouter 
 #### Solution
 Téléchargez la solution : [S12E2-CompositionObjets-Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/Exercices/cours%2024/S12E2-CompositionObjets%20-%20Solution.zip)
 
-<!-- ::: -->
+:::
 
 
-<!-- 
-## Semaine 13
+
+## Semaine 14
 ::: details Exercices sur l'utilisation les indexeurs
 
 ### Exercices sur l'utilisation les indexeurs
@@ -103,4 +103,4 @@ Mettre en pratique la création et l'utilisation d'indexeur en c#
 
 3) Tester l'ajout, la modification et la suppression d'employés dans une liste d'employés (LiseEmploye).
 
-::: -->
+:::

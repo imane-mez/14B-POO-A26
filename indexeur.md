@@ -26,7 +26,7 @@ public Type this[Type index]
 }
 ```
 
-Ici, **Type** est le type des éléments de la collection et **index** est l'argument qui permettra de trouver l'élément l'élément dans la collection (généralement la position).
+Ici, **Type** est le type des éléments de la collection et **index** est l'argument qui permettra de trouver l'élément dans la collection (généralement la position).
 
 Prenons par exemple la classe Contacts suivante qui contiendrait la liste de vos amis :
 
@@ -41,7 +41,7 @@ class Contacts
    
     public Contacts()
     {
-        _amis = new();
+        _amis = new List<Ami>();
     }
 
    
@@ -63,9 +63,9 @@ class Contacts
 
 }
 ```
-Dans cet exemple la liste d'ami est privé donc inacessible à l'extérieur de la classe.
+Dans cet exemple la liste d'amis est privée donc inacessible à l'extérieur de la classe.
 
-Voici maintenant comment nous pourrions accéder ou de modifier un ami de la liste à partir de sa position dans la liste en définissant l'indexeur de la classe : 
+Voici maintenant comment nous pourrions accéder ou modifier un ami de la liste à partir de sa position dans la liste en définissant l'indexeur de la classe : 
 
 ```c#
 public Ami this[int index]

@@ -80,14 +80,14 @@ export default defineConfig({
         items : [
           { text: 'Utilisation d\'une base de données', link: '/base_donnees' },
           { text: 'Fichier de configuration', link: '/appsettings' },
-    //       { text: 'Indexeur', link: '/indexeur' },
-    //       { text: 'Recherche dichotomique', link: '/recherche_dichotomique' },
+          { text: 'Indexeur ✨', link: '/indexeur' },
+          { text: 'Recherche dichotomique ✨', link: '/recherche_dichotomique' },
           { text: 'WPF', 
             items : [
                 { text: 'Gestion de fichiers', link: '/file_dialog' },
-                { text: 'ListeView ✨', link: '/listview' },
+                { text: 'ListeView', link: '/listview' },
                 // { text: 'TimeSpanUpDown Control', link: '/timespan_up_down_control' },
-                { text: 'Contrôles dynamiques ✨', link: '/controles_dynamiques' },  
+                { text: 'Contrôles dynamiques', link: '/controles_dynamiques' },  
             
             ]
           },
