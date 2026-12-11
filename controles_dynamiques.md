@@ -143,3 +143,5 @@ public partial class MainWindow : Window
 ## Démonstration
 
 Téléchargez la démonstraton : [DemoControlesDynamique.zip](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/D%C3%A9mo/Cours%2026/DemoControlesDynamique.zip)
+
+Téléchargez la solution : [DemoControlesDynamique.zip - Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/D%C3%A9mo/Cours%2026/DemoControlesDynamique%20-%20Solution.zip)

@@ -153,3 +153,5 @@ public Type this[Type param1, … ,Type paramN ]
 
 Téléchargez la démonstration : [Démo - indexeurs](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/D%C3%A9mo/Cours%2027/ExempleIndexeurs%20-%20D%C3%A9part.zip)
 
+Téléchargez la solution : [Démo - indexeurs - Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/D%C3%A9mo/Cours%2027/ExempleIndexeurs%20-%20D%C3%A9part%20-%20Finale.zip)
+
