@@ -4,8 +4,12 @@
 
 Il combine deux sources d'information :
 
-- La **documentation de référence de l'API**, générée automatiquement à partir des [commentaires XML](./commentaires.md) (balises `///`) présents dans votre code source.
+- La **documentation de référence de l'API**: C'est en quelque sorte le « mode d'emploi » généré automatiquement à partir de vos [commentaires XML](./commentaires.md) (balises `///`) pour expliquer à un autre programmeur comment utiliser votre code, sans qu'il ait besoin d'aller lire l'intérieur de vos fichiers .cs.
+
 - Des **articles rédigés en Markdown** (tutoriels, guides, procédures, pages d'accueil) que vous ajoutez vous-même pour compléter la documentation de référence.
+
+> [!NOTE]
+>Le terme API (Application Programming Interface) désigne simplement la liste officielle et détaillée de toutes les classes, méthodes et propriétés publiques que vous avez créées dans votre code C#. 
 
 ## Utilité
 
