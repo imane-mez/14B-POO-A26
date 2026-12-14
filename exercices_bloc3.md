@@ -103,4 +103,7 @@ Mettre en pratique la création et l'utilisation d'indexeur en c#
 
 3) Tester l'ajout, la modification et la suppression d'employés dans une liste d'employés (LiseEmploye).
 
+#### Solution
+Téléchargez la solution : [S14E1--Solution](https://github.com/imane-mez/14B-POO-A26-Exercices/blob/main/bloc3/Exercices/cours%2027/S13E1-Exercice-Indexeurs.zip)
+
 :::
