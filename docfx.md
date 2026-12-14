@@ -171,6 +171,19 @@ Rafraîchissez ensuite la page dans le navigateur pour voir le résultat.
 > [!TIP]
 > Le site généré est entièrement contenu dans le dossier `_site`. Ce sont de simples fichiers HTML statiques : vous pouvez les copier sur n'importe quel hébergement Web (GitHub Pages, GitLab Pages, un serveur IIS, etc.).
 
+
+## Ajout à un dépôt Git
+Si vous utilisez Git pour versionner votre projet, le fichier .gitignore par défaut de Visual Studio ne reconnaît pas les fichiers produits par DocFX. Comme tout code généré automatiquement (à l'image des dossiers bin/ et obj/), il est préférable de ne pas les inclure dans votre historique Git afin de ne pas alourdir le dépôt inutilement.
+Pensez donc à ajouter les lignes suivantes à la fin de votre fichier .gitignore :
+
+```gitignore
+# DocFX
+_site/
+**/api/*.yml
+**/api/.manifest
+```
+
+
 ## Sources et références
 
 - Documentation officielle de DocFx : <https://dotnet.github.io/docfx/>
